@@ -1,0 +1,18 @@
+# Build directory
+/build/
+
+# Generated executables
+vmtrace
+short-loop
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+
+# Object files
+*.o
+
+# Windows metadata
+*:Zone.Identifier

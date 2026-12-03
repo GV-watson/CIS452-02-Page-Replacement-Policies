@@ -1,0 +1,60 @@
+
+========== ALLOCATION: 20 ==========
+fifo: Page Allocation: 20, RefCount: 884543, Page Faults: 2344 (0.2650%)
+lru: Page Allocation: 20, RefCount: 884751, Page Faults: 1819 (0.2056%)
+clock: Page Allocation: 20, RefCount: 884616, Page Faults: 1992 (0.2252%)
+lfu: Page Allocation: 20, RefCount: 884651, Page Faults: 32538 (3.6781%)
+
+========== ALLOCATION: 40 ==========
+fifo: Page Allocation: 40, RefCount: 884691, Page Faults: 538 (0.0608%)
+lru: Page Allocation: 40, RefCount: 884794, Page Faults: 442 (0.0500%)
+clock: Page Allocation: 40, RefCount: 885249, Page Faults: 465 (0.0525%)
+lfu: Page Allocation: 40, RefCount: 885363, Page Faults: 25094 (2.8343%)
+
+========== ALLOCATION: 60 ==========
+fifo: Page Allocation: 60, RefCount: 885322, Page Faults: 356 (0.0402%)
+lru: Page Allocation: 60, RefCount: 884904, Page Faults: 288 (0.0325%)
+clock: Page Allocation: 60, RefCount: 885423, Page Faults: 309 (0.0349%)
+lfu: Page Allocation: 60, RefCount: 903573, Page Faults: 10919 (1.2084%)
+
+========== ALLOCATION: 80 ==========
+fifo: Page Allocation: 80, RefCount: 903169, Page Faults: 285 (0.0316%)
+lru: Page Allocation: 80, RefCount: 915828, Page Faults: 236 (0.0258%)
+clock: Page Allocation: 80, RefCount: 915664, Page Faults: 257 (0.0281%)
+lfu: Page Allocation: 80, RefCount: 915378, Page Faults: 8491 (0.9276%)
+
+========== ALLOCATION: 100 ==========
+fifo: Page Allocation: 100, RefCount: 915410, Page Faults: 248 (0.0271%)
+lru: Page Allocation: 100, RefCount: 915664, Page Faults: 222 (0.0242%)
+clock: Page Allocation: 100, RefCount: 915809, Page Faults: 230 (0.0251%)
+lfu: Page Allocation: 100, RefCount: 915667, Page Faults: 3870 (0.4226%)
+
+========== ALLOCATION: 120 ==========
+fifo: Page Allocation: 120, RefCount: 915667, Page Faults: 206 (0.0225%)
+lru: Page Allocation: 120, RefCount: 915431, Page Faults: 195 (0.0213%)
+clock: Page Allocation: 120, RefCount: 915795, Page Faults: 193 (0.0211%)
+lfu: Page Allocation: 120, RefCount: 915669, Page Faults: 2637 (0.2880%)
+
+========== ALLOCATION: 140 ==========
+fifo: Page Allocation: 140, RefCount: 915521, Page Faults: 186 (0.0203%)
+lru: Page Allocation: 140, RefCount: 915518, Page Faults: 189 (0.0206%)
+clock: Page Allocation: 140, RefCount: 915632, Page Faults: 186 (0.0203%)
+lfu: Page Allocation: 140, RefCount: 915585, Page Faults: 1155 (0.1261%)
+
+========== ALLOCATION: 160 ==========
+fifo: Page Allocation: 160, RefCount: 915685, Page Faults: 184 (0.0201%)
+lru: Page Allocation: 160, RefCount: 915443, Page Faults: 183 (0.0200%)
+clock: Page Allocation: 160, RefCount: 915809, Page Faults: 184 (0.0201%)
+lfu: Page Allocation: 160, RefCount: 915710, Page Faults: 316 (0.0345%)
+
+========== ALLOCATION: 180 ==========
+fifo: Page Allocation: 180, RefCount: 915533, Page Faults: 181 (0.0198%)
+lru: Page Allocation: 180, RefCount: 915428, Page Faults: 181 (0.0198%)
+clock: Page Allocation: 180, RefCount: 915449, Page Faults: 181 (0.0198%)
+lfu: Page Allocation: 180, RefCount: 915529, Page Faults: 181 (0.0198%)
+
+========== ALLOCATION: 200 ==========
+fifo: Page Allocation: 200, RefCount: 915686, Page Faults: 181 (0.0198%)
+lru: Page Allocation: 200, RefCount: 915549, Page Faults: 181 (0.0198%)
+clock: Page Allocation: 200, RefCount: 916391, Page Faults: 181 (0.0198%)
+lfu: Page Allocation: 200, RefCount: 915377, Page Faults: 181 (0.0198%)
